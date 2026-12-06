@@ -5,6 +5,7 @@ const cookieParser = require("cookie-parser");
 const authRoutes = require("./routes/authRoutes");
 const taskRoutes = require("./routes/taskRoutes");
 const aiRoutes = require("./routes/aiRoutes");
+const calendarRoutes = require("./routes/calendarRoutes");
 
 const app = express();
 
@@ -35,6 +36,7 @@ app.use(
 );
 
 app.use("/auth", authRoutes);
+app.use("/auth/calendar", calendarRoutes);
 app.use("/tasks", taskRoutes);
 app.use("/ai", aiRoutes);
 
